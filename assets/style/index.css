@@ -1,0 +1,5 @@
+/* Подключение всех CSS файлов */
+@import url("./reset.css");
+@import url("./font.css");
+@import url("./stl.css");
+@import url("./media.css")

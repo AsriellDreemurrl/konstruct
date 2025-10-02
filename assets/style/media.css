@@ -1,0 +1,28 @@
+@media (max-width: 1200px){
+    
+}
+
+@media (max-width: 992px){
+
+}
+
+@media (max-width: 850px){
+    .footer__company{
+        max-width: 180px;
+    }
+}
+
+@media (max-width: 812px){
+    .header__nav{
+        display: none;
+    }
+    .header__burger{
+        display: block;
+    }
+}
+
+@media (max-width: 767px){
+    .heromainer{
+        font-size: 52px;
+    }
+}
